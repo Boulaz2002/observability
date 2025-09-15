@@ -1,7 +1,7 @@
 
 ---
 
-## 📂 Project 3: Cloud-Native Monitoring & Observability Stack
+## 📂 Cloud-Native Monitoring & Observability Stack
 `observability/README.md`
 
 ```markdown
