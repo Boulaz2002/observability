@@ -4,7 +4,7 @@
 ## 📂 Cloud-Native Monitoring & Observability Stack
 `observability/README.md`
 
-```markdown
+
 # Cloud-Native Monitoring & Observability Stack  
 
 A complete monitoring stack using **Prometheus, Grafana, and Loki** for observability in cloud-native apps.  
